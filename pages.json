@@ -1,0 +1,109 @@
+{
+	"pages": [
+		{
+		"path" : "pages/home/home",
+		"style" : 
+		{
+			"navigationBarTitleText" : "黑马优购",
+			"enablePullDownRefresh" : false
+		}
+	},
+	{
+		"path" : "pages/cate/cate",
+		"style" : 
+		{
+			"navigationBarTitleText" : "分类",
+			"enablePullDownRefresh" : false
+		}
+	},
+	{
+		"path" : "pages/cart/cart",
+		"style" : 
+		{
+			"navigationBarTitleText" : "购物车",
+			"enablePullDownRefresh" : false
+		}
+	},
+	{
+		"path" : "pages/my/my",
+		"style" : 
+		{
+			"navigationBarTitleText" : "我的",
+			"enablePullDownRefresh" : false
+		}
+	}
+	],
+	"subPackages": [
+		{
+			"root": "subpkg",
+			"pages": [{
+				"path" : "goods_detail/goods_detail",
+				"style" : 
+				{
+					"navigationBarTitleText" : "",
+					"enablePullDownRefresh" : false
+				}
+			},
+			{
+				"path" : "goods_list/goods_list",
+				"style" : 
+				{
+					"navigationBarTitleText" : "",
+					//下拉刷新配置
+					"enablePullDownRefresh" : true,
+					"backgroundColor": "#f5f5f5",
+					"backgroundTextStyle": "dark",
+					//上拉触底配置
+					"onReachBottomDistance": 150
+				}
+			},
+			{
+				"path" : "search/search",
+				"style" : 
+				{
+					"navigationBarTitleText" : "",
+					"enablePullDownRefresh" : false
+				}
+			}
+				
+			]
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle":"white",
+		"navigationBarBackgroundColor": "#C00000",
+		"backgroundColor": "#FFFFFF"
+	},
+	
+	"tabBar": {
+		"selectedColor": "#d32413",
+		"list": [
+			{
+				"pagePath": "pages/home/home",
+				"text": "首页",
+				"iconPath": "static/首页_dead.png",
+				"selectedIconPath": "static/首页_active.png"
+			},
+			{
+				"pagePath": "pages/cate/cate",
+				"text": "分类",
+				"iconPath": "static/分类_dead.png",
+				"selectedIconPath": "static/分类_active.png"
+			},
+			{
+				"pagePath": "pages/cart/cart",
+				"text": "购物车",
+				"iconPath": "static/购物车_dead.png",
+				"selectedIconPath": "static/购物车_active.png"
+			},
+			{
+				"pagePath": "pages/my/my",
+				"text": "我的",
+				"iconPath": "static/我的_dead.png",
+				"selectedIconPath": "static/我的_active.png"
+			}
+				
+		]
+	}
+	
+}
